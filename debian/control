@@ -8,7 +8,7 @@ Homepage: https://it.stsbl.de/
 
 Package: stsbl-iserv-server-all-knowing-dns
 Architecture: all
-Depends: all-knowing-dns (>= 1.7.1~stsbl+1-1),
+Depends: ipv6chdetectd (>= 26.10.28.1), all-knowing-dns (>= 1.7.1~stsbl+1-1),
          iserv-update (>= 19.10.29-1),
          ${misc:Depends},
          ${perl:Depends}

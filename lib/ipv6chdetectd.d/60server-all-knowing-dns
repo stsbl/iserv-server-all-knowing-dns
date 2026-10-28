@@ -1,0 +1,6 @@
+#!/bin/bash
+set -e
+. /usr/lib/iserv/ipv6chdetectd-functions
+[ "$IPV6CHDETECTD_PHASE" = configure ] || exit 0
+
+ipv6_config all-knowing-dns.service restart /etc/all-knowing-dns.conf
